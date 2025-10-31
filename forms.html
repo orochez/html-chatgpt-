@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="static/css/urembo.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Forms</title>
+</head>
+<body>
+    <div class="form-box">
+        <form method="post" action="">
+            <h2>create an account</h2>
+            <label for="fname">First name</label>
+            <input type="text" id="fname" name="fname" placeholder="First name" required>
+            <label for="lname">Last name</label>
+            <input type="text" id="lname" name="lname" placeholder="Last name" required>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="email here........" required>
+            <label for="pass">Password</label>
+            <input type="password" id="pass" name="pass" placeholder="password here......" required>
+            <label for="cpass">Confirm password</label>
+            <input type="password" id="cpass" name="cpass" placeholder="confirm password....." required>
+            <label for="DOB">Date of Birth</label>
+            <input type="date" id="DOB" name="DOB">
+            <label for="male">Male</label>
+            <input type="radio" id="male" name="gender">
+            <label for="female">Female</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="other">other</label>
+            <input type="radio" id="other" name="gender" >
+            <label for="course">Course selected</label>
+            <select name="course" id="course">
+                <option value="js">javascript</option>
+                <option value="react">reactjs</option>
+                <option value="cyber">cybersecurity</option>
+                <option value="data">data science</option>
+                <option value="lar">laravel</option>
+                <option value="spri">springboot</option>
+            </select>
+            <label for="upload">Upload profile pictire</label>
+            <input type="file" id="upload" name="upload" required>
+            <button type="submit">Register</button>
+        </form>
+    </div>
+</body>
+</html>
